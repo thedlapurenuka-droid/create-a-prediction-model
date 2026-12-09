@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Model</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Prediction Model</h1>
+    <p>Predict future values using Machine Learning</p>
+
+    <form action="/predict" method="POST">
+        <label>Enter a Number</label>
+        <input type="number" step="any" name="input_value" placeholder="Enter a value" required>
+        <button type="submit">Generate Prediction</button>
+    </form>
+
+    <a href="/history" class="history-btn">View Prediction History</a>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
